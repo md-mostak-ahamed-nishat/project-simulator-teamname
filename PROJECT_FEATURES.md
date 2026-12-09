@@ -1,1 +1,5 @@
 # Implemented Features
+## T-5: Login with my username and password
+As a user, I want to login with my username and password so that the system can authenticate me and I can trust it.
+**Status: Implemented**
+
