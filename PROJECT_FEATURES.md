@@ -1,17 +1,20 @@
 # Implemented Features
-## T-5: Login with my username and password
-As a user, I want to login with my username and password so that the system can authenticate me and I can trust it.
+## T-1: Upload my resume
+Users can upload their resume to the system.
 **Status: Implemented**
 
-## T-2: Login page
-User email ar password diye login korte parbe.
+## T-2: Upload a job description
+Users can upload a job description for matching.
 **Status: Implemented**
 
-## T-4: Login Page
-Users can login to the system with their username and password.
+## T-3: View ATS match score
+Users can view how well their resume matches a job.
 **Status: Implemented**
 
-## T-3: User Registration Page
-Users can create a new account with their name, email and password.
-*Status: Implemented*
+## T-4: Identify missing keywords
+Users can see which job keywords are missing from their resume.
+**Status: Implemented**
 
+## T-5: View matching keywords
+Users can see which keywords in their resume match the job.
+**Status: Implemented**
