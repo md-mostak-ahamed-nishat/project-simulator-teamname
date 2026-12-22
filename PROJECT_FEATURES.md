@@ -3,3 +3,7 @@
 As a user, I want to login with my username and password so that the system can authenticate me and I can trust it.
 **Status: Implemented**
 
+## T-2: Login page
+User email ar password diye login korte parbe.
+**Status: Implemented**
+
