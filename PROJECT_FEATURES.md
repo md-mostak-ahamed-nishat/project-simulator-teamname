@@ -11,3 +11,7 @@ User email ar password diye login korte parbe.
 Users can login to the system with their username and password.
 **Status: Implemented**
 
+## T-3: User Registration Page
+Users can create a new account with their name, email and password.
+*Status: Implemented*
+
